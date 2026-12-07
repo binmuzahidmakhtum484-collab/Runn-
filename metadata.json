@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Road Race: Night",
+  "description": "A retro pseudo-3D night highway pixel racing game with drift nitro, tire wear, and 3-car competition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
